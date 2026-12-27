@@ -74,7 +74,7 @@ Atualmente estudo através da DIO e pela Fatec , aprofundando conhecimentos em I
 ## 🛠️ Tecnologias
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,git,github,vscode,docker,maven" />
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode," />
 </p>
 
 ---
